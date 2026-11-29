@@ -17,7 +17,7 @@ repos:
     rev: v0.37.0
     hooks:
       - id: markdownlint
-        args: ['--config', '.github/markdownlint.yaml']
+        args: ['--config', '.github/.markdownlint.yaml']
 
 
   - repo: https://github.com/errata-ai/vale

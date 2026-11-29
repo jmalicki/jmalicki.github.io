@@ -7,9 +7,8 @@ tags = ['hugo', 'blog', 'github-pages']
 categories = ['general']
 +++
 
-# Welcome to My Blog!
-
-This is my first blog post using **Hugo** and **GitHub Pages**. I'm excited to share my thoughts on technology, development, and more.
+This is my first blog post using **Hugo** and **GitHub Pages**.
+I'm excited to share my thoughts on technology, development, and more.
 
 ## What You Can Expect
 
@@ -22,7 +21,7 @@ This is my first blog post using **Hugo** and **GitHub Pages**. I'm excited to s
 
 I chose Hugo because:
 - ⚡ **Lightning fast** builds
-- 🎨 **Beautiful themes** like PaperMod
+- 🎨 **Beautiful themes** like Stack
 - 📱 **Mobile responsive** design
 - 🔍 **Built-in search** functionality
 - 📊 **Automatic RSS** feeds
@@ -30,13 +29,7 @@ I chose Hugo because:
 
 ## The Sidebar
 
-Notice the sidebar on the right? It shows:
-- **Recent posts** (automatically updated)
-- **Related posts** (based on tags)
-- **Tag navigation**
-- **Search functionality**
-
-This is all built-in with Hugo and the PaperMod theme!
+Use the sidebar to search the blog, browse the archives, or find posts by category or tag.
 
 ## What's Next?
 

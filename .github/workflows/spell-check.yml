@@ -9,6 +9,9 @@ on:
     paths:
       - 'content/**'
 
+permissions:
+  contents: read
+
 jobs:
   spell-check:
     runs-on: ubuntu-latest
@@ -16,18 +19,22 @@ jobs:
 
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
+          persist-credentials: false
           fetch-depth: 0
 
       - name: Smart spell check with Vale
-        uses: errata-ai/vale-action@v2
-        with:
-          files: 'content/**/*.md'
+        shell: bash
+        run: |
+          curl -fsSL https://github.com/vale-cli/vale/releases/download/v3.29.0/vale_3.29.0_Linux_64-bit.tar.gz -o "$RUNNER_TEMP/vale.tar.gz"
+          printf '%s  %s\n' 00356ae1bacd1160aa415664f3ed0d34ce9ef5319c61d31123a97366ea1a2f64 "$RUNNER_TEMP/vale.tar.gz" | sha256sum --check
+          tar -xzf "$RUNNER_TEMP/vale.tar.gz" -C "$RUNNER_TEMP" vale
+          "$RUNNER_TEMP/vale" --no-exit content | tee vale-report.txt
 
       - name: Upload spell check report
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         if: always()
         with:
           name: spell-check-report
-          path: vale-report.md
+          path: vale-report.txt

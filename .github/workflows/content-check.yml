@@ -13,28 +13,34 @@ on:
       - 'static/**'
       - 'assets/**'
 
+permissions:
+  contents: read
+
 jobs:
   content-check:
     runs-on: ubuntu-latest
 
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
+          persist-credentials: false
           fetch-depth: 0
 
       - name: Check for broken links
-        uses: gaurav-nelson/github-action-markdown-link-check@v1
+        uses: gaurav-nelson/github-action-markdown-link-check@5c5dfc0ac2e225883c0e5f03a85311ec2830d368 # v1
         with:
           use-quiet-mode: 'yes'
           use-verbose-mode: 'yes'
           config-file: '.github/link-check-config.json'
 
       - name: Markdown linting
-        uses: DavidAnson/markdownlint-cli2-action@v15
+        uses: DavidAnson/markdownlint-cli2-action@510b996878fc0d1a46c8a04ec86b06dbfba09de7 # v15
         with:
-          globs: 'content/**/*.md,static/**/*.md'
-          config: '.github/markdownlint.yaml'
+          globs: |
+            content/**/*.md
+            static/**/*.md
+          config: '.github/.markdownlint.yaml'
 
       - name: Content structure validation
         run: |
@@ -61,7 +67,11 @@ jobs:
 
       - name: Check image optimization
         run: |
-          find static -name "*.jpg" -o -name "*.jpeg" -o -name "*.png" | while read img; do
+          paths=(assets)
+          if [[ -d static ]]; then
+            paths+=(static)
+          fi
+          find "${paths[@]}" \( -name '*.jpg' -o -name '*.jpeg' -o -name '*.png' \) -print0 | while IFS= read -r -d '' img; do
             size=$(stat -c%s "$img" 2>/dev/null || stat -f%z "$img" 2>/dev/null)
             if [ "$size" -gt 1048576 ]; then
               echo "Warning: Large image detected: $img ($size bytes)"
@@ -70,19 +80,17 @@ jobs:
 
       - name: Generate content report
         run: |
-          echo "# Content Quality Report" > content-report.md
-          echo "" >> content-report.md
-          echo "## Blog Posts" >> content-report.md
-          find content/posts -name "*.md" | wc -l | xargs echo "Total posts:" >> content-report.md
-          echo "" >> content-report.md
-          echo "## Recent Posts" >> content-report.md
-          find content/posts -name "*.md" -exec basename {} \; | head -5 >> content-report.md
-          echo "" >> content-report.md
-          echo "## Word Count" >> content-report.md
-          find content/posts -name "*.md" -exec wc -w {} \; | tail -1 >> content-report.md
+          {
+            printf '%s\n\n%s\n' '# Content Quality Report' '## Blog Posts'
+            find content/posts -name '*.md' | wc -l | xargs echo 'Total posts:'
+            printf '\n%s\n' '## Recent Posts'
+            find content/posts -name '*.md' -printf '%f\n' | sort | sed -n '1,5p'
+            printf '\n%s\n' '## Word Count'
+            find content/posts -name '*.md' -print0 | xargs -0 wc -w
+          } > content-report.md
 
       - name: Upload content report
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
           name: content-quality-report
           path: content-report.md
