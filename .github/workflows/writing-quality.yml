@@ -29,5 +29,5 @@ jobs:
         run: |
           curl -fsSL https://github.com/get-woke/woke/releases/download/v0.19.0/woke-0.19.0-linux-amd64.tar.gz -o "$RUNNER_TEMP/woke.tar.gz"
           printf '%s  %s\n' db5ed0906c81323a8c478cc57e00301dbf184db7a0293d70ba9f4729b6169d8c "$RUNNER_TEMP/woke.tar.gz" | sha256sum --check
-          tar -xzf "$RUNNER_TEMP/woke.tar.gz" -C "$RUNNER_TEMP" woke
+          tar -xzf "$RUNNER_TEMP/woke.tar.gz" -C "$RUNNER_TEMP" --strip-components=1 woke-0.19.0-linux-amd64/woke
           "$RUNNER_TEMP/woke" --output github-actions --exit-1-on-failure 'content/**/*.md'

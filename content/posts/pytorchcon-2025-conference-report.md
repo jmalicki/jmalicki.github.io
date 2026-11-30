@@ -153,15 +153,14 @@ Quick highlights from the lightning talk session:
 
 ### Recommended Reading
 
-- [PyTorch 3.0 Preview Documentation](https://pytorch.org/docs/3.0/)
+- [PyTorch Documentation](https://docs.pytorch.org/docs/stable/)
 - [Mobile Deployment Guide](https://pytorch.org/mobile/)
 - [Scientific Computing Tutorials](https://pytorch.org/tutorials/)
 
 ### Conference Materials
 
-- [Talk recordings](https://pytorchcon2025.com/recordings) (available in 2 weeks)
-- [Slides and code](https://github.com/pytorchcon2025/slides)
-- [Networking contacts](https://pytorchcon2025.com/attendees)
+- [Conference archive](https://events.linuxfoundation.org/archive/2025/pytorch-conference/)
+- [Session recordings and recap](https://pytorch.org/newsletter/november-2025/)
 
 ## Conclusion
 
