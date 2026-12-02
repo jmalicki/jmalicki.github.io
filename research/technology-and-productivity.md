@@ -1,6 +1,6 @@
 # When new technology changes how work gets done
 
-[Unpublished blog draft](../content/posts/when-code-is-cheaper-than-the-meeting.md)
+[Unpublished blog draft](../content/posts/code-got-cheap-and-we-still-work-like-its-expensive.md)
 
 **General economic claim.** Holding the desired output and quality fixed, a firm chooses among feasible input combinations at their relative prices. If alternative combinations are available, a change in relative prices can change the least costly way to produce that output. The degree of substitution matters. A cheaper input can also increase the value of a complementary one. This is why cheaper implementation gives a team a reason to reconsider its mix of specification, experiments, user time, and review. It predicts no universal reduction in meetings. OpenStax gives the conventional cost-minimization result. Milgrom and Roberts extend the argument to mutually reinforcing changes in manufacturing practices. [OpenStax, *Principles of Microeconomics*, §7.5](https://openstax.org/books/principles-microeconomics-3e/pages/7-5-costs-in-the-long-run) · [Milgrom and Roberts, *American Economic Review* (1990), pp. 513–515](https://web.stanford.edu/~milgrom/publishedarticles/The%20Economics%20of%20Modern%20Manufacturing.pdf#page=4)
 

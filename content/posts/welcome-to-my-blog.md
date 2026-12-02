@@ -1,6 +1,6 @@
 +++
 date = '2025-10-24T10:03:52-07:00'
-draft = false
+draft = true
 title = 'Welcome to My Blog'
 description = 'My first blog post using Hugo and GitHub Pages'
 tags = ['hugo', 'blog', 'github-pages']

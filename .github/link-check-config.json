@@ -11,12 +11,15 @@
     },
     {
       "pattern": "^https://127.0.0.1"
+    },
+    {
+      "pattern": "^/how-i-write/"
     }
   ],
   "replacementPatterns": [
     {
       "pattern": "^/",
-      "replacement": "https://jmalicki.github.io/blog/"
+      "replacement": "https://jmalicki.github.io/"
     }
   ],
   "httpHeaders": [
