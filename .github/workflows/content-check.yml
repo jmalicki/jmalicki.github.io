@@ -32,6 +32,7 @@ jobs:
         with:
           use-quiet-mode: 'yes'
           use-verbose-mode: 'yes'
+          folder-path: 'content'
           config-file: '.github/link-check-config.json'
 
       - name: Markdown linting

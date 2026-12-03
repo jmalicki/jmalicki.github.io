@@ -97,7 +97,7 @@ pass][claude-best-practices].
 [Throwing code away][brooks-throwaway] takes a similar shift in habits. When a working prototype took two weeks to
 build, deleting it felt wasteful, so teams either argued in docs for days to avoid building the wrong thing or tried to
 clean up a messy prototype and ship it. When a rough working version [takes an hour][antirez], we can afford to [build
-two competing sketches][dow-parallel], put both in front of a user to see where they hesitate, and then delete both
+two competing sketches][parallel-design], put both in front of a user to see where they hesitate, and then delete both
 branches before writing the real thing cleanly. [Treating quick drafts][willison-patterns] as
 [disposable][honeycomb-disposable] is how we get fast feedback without falling into the 31-week CAD trap of trying to
 turn exploratory code into production software.
@@ -153,63 +153,63 @@ acting as a hands-on editor over the argument, structure, cuts, and voice. More 
 
 [metr]: https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/
 [nolan]: https://nolanlawson.com/2026/02/07/we-mourn-our-craft/
-[drew]: https://drewdevault.com/2026/01/29/The-cults-of-TDD-and-GenAI.html
+[drew]: https://drewdevault.com/2026/01/29/2026-01-29-Cult-of-TDD-and-LLMs.html
 [mitchell]: https://mitchellh.com/writing/my-ai-adoption-journey
 [codex-agent]: https://openai.com/index/introducing-codex/
 [copilot-agent]: https://github.blog/news-insights/product-news/github-copilot-meet-the-new-coding-agent/
 [claude-code]: https://anthropic.com/claude-code
 [emschwartz]: https://emschwartz.me/notes-from-the-ai-coding-transition/
 [lucumr]: https://lucumr.pocoo.org/2025/6/12/agentic-coding/
-[charity]: https://charity.wtf/2026/06/15/ai-demands-more-engineering-discipline-not-less/
+[charity]: https://martinfowler.com/articles/exploring-gen-ai/humans-and-agents.html
 [peng]: https://arxiv.org/abs/2302.06590
 [paradis]: https://arxiv.org/abs/2410.12944
-[cui]: https://doi.org/10.1287/mnsc.2025.00535
-[boehm]: https://doi.org/10.1109/TSE.1984.5010193
+[cui]: https://www.microsoft.com/en-us/research/publication/the-effects-of-generative-ai-on-high-skilled-work-evidence-from-three-field-experiments-with-software-developers/
+[boehm]: https://archive.org/details/softwareengineer0000boeh
 [mcconnell-rd]: https://www.microsoftpressstore.com/store/rapid-development-taming-wild-software-schedules-9781556159008
 [mcconnell-cc]: https://www.microsoftpressstore.com/store/code-complete-9780735619678
 [fowler-beck]: https://www.martinfowler.com/articles/designDead.html
-[cusumano]: https://doi.org/10.1145/255656.255698
+[cusumano]: https://archive.org/details/microsoftsecrets00cusu
 [reinertsen]: https://hbr.org/2012/05/six-myths-of-product-development
-[brooks-silver-bullet]: https://doi.org/10.1109/MC.1987.1663532
+[brooks-silver-bullet]: https://worrydream.com/refs/Brooks_1986_-_No_Silver_Bullet.pdf
 [swebench]: https://hai.stanford.edu/ai-index/2025-ai-index-report
 [metr-horizon]: https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/
 [dora-2025]: https://dora.dev/research/2025/dora-report/
 [so-survey]: https://survey.stackoverflow.co/2025/ai/
 [solow-wiki]: https://en.wikipedia.org/wiki/Robert_Solow
 [solow]: https://www.standupeconomist.com/pdf/misc/solow-computer-productivity.pdf
-[oliner-sichel]: https://doi.org/10.1257/jep.14.4.3
-[five-years]: https://doi.org/10.1162/003465303772815736
-[bresnahan]: https://doi.org/10.1162/003355302753399526
+[oliner-sichel]: https://www.federalreserve.gov/pubs/feds/2000/200020/200020pap.pdf
+[five-years]: https://ideas.repec.org/a/tpr/restat/v85y2003i4p793-808.html
+[bresnahan]: https://www.nber.org/papers/w7136
 [bank]: https://economics.mit.edu/sites/default/files/publications/upstairs%20downstairs%202002.pdf
 [david]: https://gwern.net/doc/economics/automation/1990-david.pdf
 [fiszbein]: https://www.nber.org/papers/w28076
-[macromed]: https://www.iecon.net/wp-content/uploads/2015/01/jep-as-published.pdf#page=4
+[macromed]: https://ideas.repec.org/a/aea/jecper/v14y2000i4p23-48.html
 [review]: https://fion.ac/jellyfish.pdf
-[cad]: https://doi.org/10.1111/j.1540-5885.2012.00959.x
+[cad]: https://sebastianfixson.com/wp-content/uploads/2021/04/19-FixsonandMarion2012-JPIM-onBackloading.pdf
 [harness-eng]: https://openai.com/index/harness-engineering/
 [willison-verify]: https://simonwillison.net/guides/agentic-engineering-patterns/agentic-manual-testing/
 [feedback-loopable]: https://ampcode.com/notes/feedback-loopable
 [claude-best-practices]: https://code.claude.com/docs/en/best-practices
 [brooks-throwaway]: https://wiki.c2.com/?PlanToThrowOneAway
 [antirez]: https://antirez.com/news/158
-[dow-parallel]: https://doi.org/10.1145/1879831.1879836
+[parallel-design]: https://www.nngroup.com/articles/parallel-design/
 [willison-patterns]: https://simonwillison.net/guides/agentic-engineering-patterns/
-[honeycomb-disposable]: https://www.honeycomb.io/blog/disposable-code-is-here-to-stay-but-durable-code-is-what-runs-the-world
+[honeycomb-disposable]: https://www.honeycomb.io/blog/disposable-code-is-here-to-stay
 [calcado-rfc]: https://philcalcado.com/2018/11/19/a_structured_rfc_process.html
 [bezos-wiki]: https://en.wikipedia.org/wiki/Jeff_Bezos
 [bezos-doors]: https://s2.q4cdn.com/299287126/files/doc_financials/annual/2015-Letter-to-Shareholders.PDF
 [forsgren-wiki]: https://en.wikipedia.org/wiki/Nicole_Forsgren
-[humble-wiki]: https://en.wikipedia.org/wiki/Jez_Humble
+[humble-wiki]: https://continuousdelivery.com/about/
 [genekim-wiki]: https://en.wikipedia.org/wiki/Gene_Kim
 [dora-approvals]: https://dora.dev/capabilities/streamlining-change-approval/
-[bosu]: https://doi.org/10.1109/MSR.2015.21
-[tangled]: https://doi.org/10.1145/2393596.2393656
+[bosu]: https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/bosu2015useful.pdf
+[tangled]: https://www.microsoft.com/en-us/research/publication/how-do-software-engineers-understand-code-changes-an-exploratory-study-in-industry/
 [laycock-cr]: https://martinfowler.com/rachels-ramblings/code-review.html
-[von-hippel]: https://doi.org/10.1287/mnsc.48.7.821.2817
+[von-hippel]: https://dspace.mit.edu/handle/1721.1/127249
 [von-hippel-wiki]: https://en.wikipedia.org/wiki/Eric_von_Hippel
-[bloom]: https://doi.org/10.1287/mnsc.2014.2013
+[bloom]: https://www.nber.org/papers/w14975
 [jevons]: https://en.wikipedia.org/wiki/Jevons_paradox
-[autor-jep]: https://doi.org/10.1257/jep.29.3.3
-[koch]: https://doi.org/10.1093/ej/ueab009
-[dixon]: https://doi.org/10.1287/mnsc.2020.3812
+[autor-jep]: https://ideas.repec.org/a/aea/jecper/v29y2015i3p3-30.html
+[koch]: https://www.ifo.de/DocDL/cesifo1_wp7608.pdf
+[dixon]: https://ideas.repec.org/a/inm/ormnsc/v67y2021i9p5586-5605.html
 [insead]: https://sites.insead.edu/facultyresearch/research/doc.cfm?did=75343
