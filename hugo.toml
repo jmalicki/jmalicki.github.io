@@ -1,18 +1,18 @@
 baseURL = 'https://jmalicki.github.io/'
-languageCode = 'en-us'
+locale = 'en-us'
 title = 'My Blog'
 theme = 'stack'
 copyright = 'Joseph Malicki'
 
 [params]
-  mainSections = ['post']
+  mainSections = ['posts']
   featuredImageField = 'image'
   rssFullContent = true
   
   [params.sidebar]
     emoji = '📝'
     subtitle = 'A blog about technology and development'
-    avatar = { enabled = true, local = true, src = 'img/avatar.png' }
+    avatar = 'img/avatar.png'
   
   [params.article]
     math = false
@@ -39,7 +39,7 @@ copyright = 'Joseph Malicki'
     default = 'auto'
   
   [params.imageProcessing]
-    cover = { enabled = true }
+    thumbnail = { enabled = true }
     content = { enabled = true }
 
 [menu]
@@ -54,6 +54,11 @@ copyright = 'Joseph Malicki'
     name = 'Archives'
     url = '/archives/'
     weight = 2
+  [[menu.main]]
+    identifier = 'search'
+    name = 'Search'
+    url = '/search/'
+    weight = 3
   
   [[menu.social]]
     identifier = 'github'

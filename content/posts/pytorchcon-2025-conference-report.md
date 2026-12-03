@@ -7,11 +7,11 @@ tags = ['pytorch', 'conference', 'machine-learning', 'research', 'deep-learning'
 categories = ['conference']
 +++
 
-# PyTorchCon 2025 Conference Report
-
-Last week I attended PyTorchCon 2025 in San Francisco, and it was an incredible showcase of the latest developments in the PyTorch ecosystem. Here are my key takeaways from the most impactful talks and emerging trends.
+Last week I attended PyTorchCon 2025 in San Francisco, and it was an incredible showcase of the latest developments in
+the PyTorch ecosystem. Here are my key takeaways from the most impactful talks and emerging trends.
 
 ## Table of Contents
+
 - [Keynote Highlights](#keynote-highlights)
 - [Standout Talks](#standout-talks)
 - [Emerging Trends](#emerging-trends)
@@ -25,6 +25,7 @@ Last week I attended PyTorchCon 2025 in San Francisco, and it was an incredible 
 ## Keynote Highlights
 
 ### The Future of PyTorch: PyTorch 3.0 Roadmap
+
 The opening keynote by Soumith Chintala revealed exciting plans for PyTorch 3.0, focusing on:
 - **Compiled execution** with improved performance
 - **Enhanced mobile deployment** capabilities
@@ -73,18 +74,21 @@ Practical insights on deploying PyTorch models in production:
 ## Emerging Trends
 
 ### 1. **Multimodal AI Integration**
+
 Several talks highlighted the growing importance of multimodal models:
 - **Vision-Language models** with improved efficiency
 - **Audio-visual learning** applications
 - **Cross-modal attention** mechanisms
 
 ### 2. **Edge Computing Focus**
+
 Strong emphasis on deploying models at the edge:
 - **Federated learning** frameworks
 - **Privacy-preserving** training methods
 - **Hardware-software co-design**
 
 ### 3. **Scientific Computing Convergence**
+
 Growing overlap between ML and traditional scientific computing:
 - **Differentiable programming** for physics simulations
 - **Neural differential equations** applications
@@ -95,6 +99,7 @@ Growing overlap between ML and traditional scientific computing:
 ### New PyTorch Features
 
 #### 1. Enhanced Autograd System
+
 ```python
 # New context manager for custom gradients
 with torch.autograd.set_custom_grad_fn(my_custom_grad):
@@ -102,11 +107,13 @@ with torch.autograd.set_custom_grad_fn(my_custom_grad):
 ```
 
 #### 2. Improved Memory Management
+
 - **Automatic memory optimization** for large models
 - **Better garbage collection** strategies
 - **Memory profiling** tools
 
 #### 3. Distributed Training Improvements
+
 - **Faster communication** protocols
 - **Better fault tolerance** mechanisms
 - **Simplified multi-GPU** setup
@@ -123,11 +130,13 @@ Based on the conference presentations, here are the papers I'm most excited abou
 ## Community Highlights
 
 ### PyTorch Ecosystem Growth
+
 - **500+ new packages** in the PyTorch ecosystem
 - **Growing adoption** in academia and industry
 - **Strong community** contributions and support
 
 ### Lightning Talks
+
 Quick highlights from the lightning talk session:
 - **Model compression** techniques
 - **Interpretability** tools and methods
@@ -143,20 +152,23 @@ Quick highlights from the lightning talk session:
 ## Resources and Next Steps
 
 ### Recommended Reading
-- [PyTorch 3.0 Preview Documentation](https://pytorch.org/docs/3.0/)
+
+- [PyTorch Documentation](https://docs.pytorch.org/docs/stable/)
 - [Mobile Deployment Guide](https://pytorch.org/mobile/)
 - [Scientific Computing Tutorials](https://pytorch.org/tutorials/)
 
 ### Conference Materials
-- [Talk recordings](https://pytorchcon2025.com/recordings) (available in 2 weeks)
-- [Slides and code](https://github.com/pytorchcon2025/slides)
-- [Networking contacts](https://pytorchcon2025.com/attendees)
+
+- [Conference archive](https://events.linuxfoundation.org/archive/2025/pytorch-conference/)
+- [Session recordings and recap](https://pytorch.org/newsletter/november-2025/)
 
 ## Conclusion
 
-PyTorchCon 2025 showcased the incredible momentum in the PyTorch ecosystem. The combination of cutting-edge research, practical applications, and strong community support makes this an exciting time to be working with PyTorch.
+PyTorchCon 2025 showcased the incredible momentum in the PyTorch ecosystem. The combination of cutting-edge research,
+practical applications, and strong community support makes this an exciting time to be working with PyTorch.
 
-The conference reinforced that PyTorch is not just a framework—it's becoming the foundation for the next generation of AI applications, from mobile devices to scientific research.
+The conference reinforced that PyTorch is not just a framework—it's becoming the foundation for the next generation of
+AI applications, from mobile devices to scientific research.
 
 *What were your favorite talks from PyTorchCon 2025? Let me know in the comments!*
 
