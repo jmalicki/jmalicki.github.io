@@ -14,6 +14,12 @@
     },
     {
       "pattern": "^/how-i-write/"
+    },
+    {
+      "pattern": "^/posts/what-the-december-2-crypto-warnings-mean-for-normal-people/"
+    },
+    {
+      "pattern": "^/posts/hardening-macos-linux-and-ssh-for-post-quantum-crypto/"
     }
   ],
   "replacementPatterns": [

@@ -1,0 +1,42 @@
+/* Editorial typography overrides for article titles, subtitles, and inline code */
+
+:root {
+    --code-font-family: ui-monospace, "SFMono-Regular", Menlo, Monaco, Consolas, monospace;
+    --code-background-color: rgba(27, 31, 36, 0.06);
+    --code-text-color: #24292f;
+
+    &[data-scheme="dark"] {
+        --code-background-color: rgba(255, 255, 255, 0.1);
+        --code-text-color: rgba(255, 255, 255, 0.9);
+    }
+}
+
+.main-article .article-header .article-title {
+    font-size: 2.6rem;
+    font-weight: 700;
+    line-height: 1.22;
+    letter-spacing: -0.015em;
+
+    @include respond(xl) {
+        font-size: 3rem;
+    }
+}
+
+.article-subtitle {
+    font-size: 1.55rem;
+    font-style: italic;
+    font-weight: 400;
+    line-height: 1.45;
+    color: var(--card-text-color-tertiary);
+    margin-top: 2px;
+
+    @include respond(xl) {
+        font-size: 1.65rem;
+    }
+}
+
+.article-content :not(pre) > code {
+    font-size: 0.86em;
+    padding: 0.14em 0.38em;
+    border-radius: 5px;
+}

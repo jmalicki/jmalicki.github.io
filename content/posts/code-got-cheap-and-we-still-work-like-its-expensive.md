@@ -148,8 +148,9 @@ define the new craft.
 
 ---
 
-*I wrote this post with Gemini 4 Carbon, using the model like a reporter for source research and rough drafts while
-acting as a hands-on editor over the argument, structure, cuts, and voice. More on [how I write](/how-i-write/).*
+*I wrote this post with [Gemini 4 Carbon][gemini], using the model like a reporter for source research and rough
+drafts while acting as a hands-on editor over the argument, structure, cuts, and voice. More on [how I
+write](/how-i-write/).*
 
 [metr]: https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/
 [nolan]: https://nolanlawson.com/2026/02/07/we-mourn-our-craft/
@@ -213,3 +214,4 @@ acting as a hands-on editor over the argument, structure, cuts, and voice. More 
 [koch]: https://www.ifo.de/DocDL/cesifo1_wp7608.pdf
 [dixon]: https://ideas.repec.org/a/inm/ormnsc/v67y2021i9p5586-5605.html
 [insead]: https://sites.insead.edu/facultyresearch/research/doc.cfm?did=75343
+[gemini]: https://deepmind.google/models/model-cards/gemini-4-carbon/
